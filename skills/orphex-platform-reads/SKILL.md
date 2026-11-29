@@ -87,7 +87,7 @@ Each line is one `guide` entry: its id, then a sample of the Turkish and English
 - `platform_reads_appsflyer_v1` — appsflyer; what changed in appsflyer
 - `platform_reads_bing_v1` — microsoft ads; microsoft ads reklam onay durumu
 - `platform_reads_criteo_structure_v1` — Criteo reklamveren listesi; criteo entity settings
-- `platform_reads_criteo_v1` — criteo performans; criteo report
+- `platform_reads_criteo_v1` — criteo performans; compare criteo with another channel
 - `platform_reads_dengage_activity_v1` — dengage gönderim sayıları; dengage instant push report
 - `platform_reads_dengage_changes_v1` — dengage kişi bilgisi; dengage erasure request status
 - `platform_reads_dengage_v1` — dengage gönderimleri; dengage import job status
