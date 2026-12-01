@@ -204,7 +204,7 @@ Each line is one `skill` entry: its id, then a sample of the Turkish and English
 - `netmera_person_data_v1` — netmera kullanıcı profili oku; mark a netmera inbox message read
 - `netmera_send_v1` — netmera push gönder; how many users will a netmera push reach
 - `quarterly_executive_deck_v1` — çeyreklik yönetici sunumu; quarterly performance slides
-- `routine_authoring_v1` — özel rutin yaz; archive a custom routine
+- `routine_authoring_v1` — rutin kur; set up a recurring check
 - `scorecard_authoring_v1` — scorecard oluştur; build a KPI tracking board
 - `search_console_sitemap_write_v1` — search console sitemap gönder; site haritasını search console'dan kaldır
 - `sheets_export_catalog_v1` — ürün kataloğunu sheet'e aktar; export the whole product feed to a sheet
