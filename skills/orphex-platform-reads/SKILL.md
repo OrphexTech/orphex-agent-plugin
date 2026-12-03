@@ -99,7 +99,7 @@ Each line is one `guide` entry: its id, then a sample of the Turkish and English
 - `platform_reads_google_analytics_v1` — ga4; which app does this GA4 property measure
 - `platform_reads_google_assets_v1` — Google başlık hangi pozisyona pinli; which ads use this asset
 - `platform_reads_google_changes_v1` — Google değişiklik geçmişi; google recommendations
-- `platform_reads_google_conversions_v1` — dönüşüm hedefleri; conversion label
+- `platform_reads_google_conversions_v1` — dönüşüm hedefleri; when did a conversion setting change
 - `platform_reads_google_criteria_v1` — Google kampanya ülke kırılımı; which audience is profitable
 - `platform_reads_google_segments_v1` — Google kırılımları neler; placement performance
 - `platform_reads_google_studies_v1` — Google deneyi anlamlı mı; did my ads lift awareness
