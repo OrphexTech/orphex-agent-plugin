@@ -199,6 +199,9 @@ Each line is one `skill` entry: its id, then a sample of the Turkish and English
 - `merchant_center_data_source_write_v1` — merchant center feed'i şimdi çek; change a merchant center feed's fetch schedule
 - `merchant_center_inventory_write_v1` — merchant center bölgesel fiyat ayarla; delete a merchant center local inventory
 - `merchant_center_issue_action_write_v1` — merchant center sorun için inceleme iste; answer a merchant center issue form
+- `merchant_center_lfp_write_v1` — merchant center lfp mağaza gönder; report an lfp store sale
+- `merchant_center_notification_write_v1` — merchant center bildirim aboneliği; delete a merchant center notification subscription
+- `merchant_center_order_tracking_write_v1` — merchant center sipariş takip sinyali; send delivery times for an order
 - `merchant_center_product_input_write_v1` — merchant center ürün ekle; upload a product to a merchant center data source
 - `merchant_center_promotion_write_v1` — merchant center promosyon oluştur; merchant center promosyonunu güncelle
 - `merchant_center_region_write_v1` — merchant center bölgesi oluştur; create merchant center regions in bulk
