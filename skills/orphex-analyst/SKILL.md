@@ -182,8 +182,10 @@ in it; `skill_catalog` is the only way to reach them.
 Each line is one `guide` entry: its id, then a sample of the Turkish and English phrases that indicate it.
 
 - `ad_policy_status_v1` — reklam onaylandı mı; which headlines were disapproved
+- `agent_carried_lines_v1` — ajanlar arası taşınan satırların biçimi; what does the measurement line's reason mean
 - `agent_coordinator_protocol_v1` — koordinatör ajan nasıl çalışır; what happened to yesterday's proposals
 - `agent_run_protocol_v1` — ajan koşusu nasıl başlar ve biter; budget agent or bid agent for this campaign
+- `agent_setup_questions_v1` — ajan hangi kurulum sorularını soruyor; where is a setup answer saved
 - `brand_memory_usage_v1` — marka hafızası; which notes apply to this change
 - `change_history_read_v1` — ne değişti; who paused my campaign
 - `creative_fatigue_diagnosis_v1` — kreatif yorgunluğu; creative fatigue
