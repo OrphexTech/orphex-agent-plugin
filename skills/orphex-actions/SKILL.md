@@ -193,6 +193,13 @@ Each line is one `skill` entry: its id, then a sample of the Turkish and English
 - `impact_analysis_run_v1` — impact analizi çalıştır; is this campaign really lifting results
 - `insider_catalog_write_v1` — Insider kataloğuna ürün yükle; add a locale to the insider catalog
 - `media_upload_v1` — video yükle; bulk image upload
+- `merchant_center_account_settings_write_v1` — merchant center programını aç; link merchant center to my google business profile
+- `merchant_center_conversion_source_write_v1` — merchant center dönüşüm kaynağı oluştur; restore a merchant center conversion source
+- `merchant_center_data_source_write_v1` — merchant center feed'i şimdi çek; change a merchant center feed's fetch schedule
+- `merchant_center_inventory_write_v1` — merchant center bölgesel fiyat ayarla; delete a merchant center local inventory
+- `merchant_center_issue_action_write_v1` — merchant center sorun için inceleme iste; answer a merchant center issue form
+- `merchant_center_product_input_write_v1` — merchant center ürün ekle; upload a product to a merchant center data source
+- `merchant_center_promotion_write_v1` — merchant center promosyon oluştur; merchant center promosyonunu güncelle
 - `meta_business_finance_write_v1` — Meta Business kredi hattı ve faturalarını oku; rename or delete a meta invoice group
 - `meta_business_people_access_v1` — Meta Business'a kişi davet et; meta business people and access
 - `meta_business_portfolio_assets_v1` — Meta Business portföyünü oku; read a Meta Business portfolio
