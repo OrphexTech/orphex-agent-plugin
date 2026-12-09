@@ -129,7 +129,7 @@ Each line is one `guide` entry: its id, then a sample of the Turkish and English
 - `platform_reads_pipedrive_communication_v1` — Pipedrive e-postaları; Pipedrive deal files and emails
 - `platform_reads_pipedrive_crm_v1` — Pipedrive CRM oku; Pipedrive activity notes products
 - `platform_reads_pipedrive_relations_v1` — Pipedrive takipçileri ve katılımcılar; Pipedrive teams roles permission sets
-- `platform_reads_playstore_structure_v1` — Play Store uygulama listesi; play console crash groups
+- `platform_reads_playstore_structure_v1` — Play Store uygulama listesi; google play app recovery actions
 - `platform_reads_playstore_v1` — google play okuması; play store data freshness
 - `platform_reads_reddit_structure_v1` — Reddit Ads hesaplarını listele; reddit ad group bid strategy
 - `platform_reads_reddit_v1` — Reddit Ads performans; reddit ads change history
