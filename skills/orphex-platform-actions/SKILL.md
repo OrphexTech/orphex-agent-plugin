@@ -62,7 +62,7 @@ Each line is one `guide` entry: its id, then a sample of the Turkish and English
 - `platform_actions_amazon_seller_warehousing_writes_v1` — amazon inbound plan oluştur; awd replenishment
 - `platform_actions_amazon_seller_writes_v1` — amazon fiyatını güncelle; create amazon a+ content
 - `platform_actions_criteo_writes_v1` — Criteo değişikliği öner; propose a criteo change
-- `platform_actions_dv360_guaranteed_deals_v1` — set up a programmatic guaranteed deal in DV360; programmatic guaranteed kurulumu
+- `platform_actions_dv360_guaranteed_deals_v1` — set up a programmatic guaranteed deal in DV360; DV360 line item'ı deal'e hedefle
 - `platform_actions_hepsiburada_writes_v1` — hepsiburada fiyat güncelle; create hepsiburada products
 - `platform_actions_n11_writes_v1` — n11 fiyat güncelle; send an n11 invoice link
 - `platform_actions_pipedrive_crm_admin_v1` — assign a user to a Pipedrive role; Pipedrive takımı oluştur
