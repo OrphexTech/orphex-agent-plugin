@@ -5,7 +5,7 @@
 # Orphex MCP
 
 **Ask your AI assistant about your ad accounts — spend, ROAS and campaigns across Google Ads,
-Meta, TikTok and 20+ more platforms — and make changes only after you approve them.**
+Meta, TikTok and 40+ more platforms — and make changes only after you approve them.**
 
 Remote MCP server and plugin for Claude, ChatGPT, Cursor, Gemini CLI and other AI assistants.
 
@@ -25,9 +25,12 @@ read that fits the question.
 | Approval-first changes | "Pause the 'Black Friday Prospecting' campaign on Meta, and show me the preview before you apply it." |
 | Pacing and anomalies | "Are any campaigns pacing to overspend this month, or showing an unusual drop in conversions?" |
 
-**Platforms:** Google Ads, Meta, TikTok, LinkedIn, Pinterest, Snapchat, X Ads, Apple Ads,
-Google Analytics 4, Shopify, AppsFlyer, Adjust and more than a dozen other ad, analytics and
-commerce platforms. Which of them a workspace reaches depends on what it has connected in
+**Platforms:** ad platforms such as Google Ads, Meta, TikTok, LinkedIn, Pinterest,
+Snapchat, X Ads, Reddit, Apple Ads, Microsoft Ads and Amazon Ads; analytics and app
+measurement such as Google Analytics 4, Merchant Center, AppsFlyer, Adjust, Singular and
+Firebase; stores and marketplaces such as Shopify, Amazon seller, Trendyol, Hepsiburada and
+n11; and CRM and messaging tools such as Klaviyo, Braze, Netmera and Pipedrive — more than
+forty in all. Which of them a workspace reaches depends on what it has connected in
 Orphex.
 
 ## Manual MCP setup
@@ -57,16 +60,19 @@ only then makes the change.
 - Five skills, written as plain Markdown instructions:
   - `orphex-actions` — makes a change you ask for, such as pausing or enabling a
     campaign, changing a budget or a bid, creating a campaign, ad set or ad, adding
-    negative keywords, uploading media, changing Tag Manager, GA4, Singular or Insider
-    catalog settings, or undoing an earlier change, through the approval-first flow
+    negative keywords, uploading media, changing Tag Manager, GA4, Merchant Center,
+    Singular or Insider catalog settings, changing a price, stock or promotion in a store
+    or marketplace, sending a push, email or in-app message to your customers, updating a
+    CRM or ERP record, or undoing an earlier change, through the approval-first flow
     described below.
   - `orphex-analyst` — answers questions about what the numbers are, why they moved
     and what to do about it, and routes each one to the prepared method that fits.
   - `orphex-platform-actions` — routes a change you ask for on one named platform, such
     as a Trendyol price or an Amazon inbound plan, to the guide for that platform's own
     changes, which `orphex-actions` then makes through the same approval-first flow.
-  - `orphex-platform-reads` — routes a question that names one advertising platform to
-    the guide for that platform's own live reads.
+  - `orphex-platform-reads` — routes a question that names one platform, whether an ad,
+    analytics, store, marketplace or CRM platform, to the guide for that platform's own
+    live reads.
   - `orphex-reporting` — builds a report, such as a weekly or monthly performance
     report, an executive summary or an account review, by filling one of the report
     templates the workspace can use.
@@ -125,6 +131,14 @@ time:
 A few changes run in a single call with no separate preview; for those the skill tells
 Claude to describe what the call will do and to make it only after you say yes. Undoing a
 change is a new proposal that goes through the same preview and approval.
+
+Some changes reach past your ad accounts and cannot be called back once they run: a push,
+email or in-app message sent through Braze, Netmera, Firebase or Dengage reaches your
+customers, and deleting a user, a segment or a catalog item, or opening a data-erasure
+request, removes that data in the platform. A price, stock level or promotion in a store
+or marketplace, and a record in a CRM or ERP, change what your customers or your team see
+as soon as the change runs. Each of them still runs only after your approval, so read the
+preview, or Claude's description of the call, before you say yes.
 
 Changes go only through the Orphex endpoint below, and only where Orphex allows them:
 your Orphex plan has to include changes, the workspace has to have them switched on

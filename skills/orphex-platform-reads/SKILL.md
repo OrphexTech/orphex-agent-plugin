@@ -1,16 +1,18 @@
 ---
 name: orphex-platform-reads
 description: >-
-  Route a question that names an advertising platform to the Orphex guide that documents
-  that platform's own live reads — Google, Meta, TikTok, LinkedIn, Pinterest, Apple Ads,
-  X Ads, Snapchat, OpenAI Ads, Meta organic pages, Yandex, Criteo, GA4, Adjust, AppsFlyer,
-  App Store Connect, Google Play, Merchant Center, Search Console, Google Tag Manager,
-  Singular, Klaviyo, Shopify, IKAS, Ticimax and T-Soft. Use it when the answer has to be
-  what the platform says right now — current accounts and their settings, live entity
-  status, fresh performance, recent changes, provider recommendations — rather than
-  Orphex's stored analytics, and use the analyst skill for the method that surrounds the
-  call. Each provider's guide states the tools it serves, the metric and dimension
-  vocabulary it publishes, and the shapes it refuses; this file names which one to open.
+  Route a question that names one platform to the Orphex guide that documents that
+  platform's own live reads — ad platforms (Google, Meta and its organic pages, TikTok,
+  LinkedIn, Pinterest, Snapchat, X, Reddit, Apple Ads, Microsoft Ads, Amazon Ads and DSP,
+  Criteo, Taboola, RTB House, Yandex, OpenAI Ads), analytics and app measurement (GA4, Tag
+  Manager, Search Console, Merchant Center, Adjust, AppsFlyer, Singular, Firebase,
+  Mixpanel, App Store Connect, Google Play), stores and marketplaces (Shopify, Amazon
+  seller, Trendyol, Hepsiburada, n11, IKAS, Ticimax, T-Soft, IdeaSoft, Akinon) and CRM,
+  messaging and ERP tools (Klaviyo, Dengage, Emarsys, Pipedrive, Nebim). Use it when the
+  answer has to be what the platform says right now — current accounts and settings, live
+  entity status, fresh performance, orders, listings and stock, recent changes — rather
+  than Orphex's stored analytics, and use the analyst skill for the method that surrounds
+  the call. This file names which guide to open.
 ---
 
 # Orphex platform reads

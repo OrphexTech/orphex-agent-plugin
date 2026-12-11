@@ -3,15 +3,16 @@ name: orphex-actions
 description: >-
   Make a change the person asks for over an Orphex MCP connection — pause or enable a
   campaign, change a budget or a bid, create a campaign, ad set or ad, add or remove
-  negative keywords, upload media, change Tag Manager, GA4, Singular or Insider catalog
-  settings, undo an earlier change, or approve, reject or cancel a change that is waiting
-  — and only when the person asked for that change. It carries the approval-first write
-  flow: find and describe the write, propose it, show the person the preview, execute only
-  after they approve, report the outcome from the request's own status, and undo through a
-  new proposal. Nothing runs without the person's approval. Do not use it to answer what
-  the numbers are or to build a report; those are orphex-analyst and orphex-reporting. On
-  a connection whose plan or workspace does not have writes switched on it says what the
-  server says and changes nothing.
+  negative keywords, upload media, change Tag Manager, GA4, Merchant Center or Singular
+  settings, change a price, stock or promotion in a store or marketplace, send a push,
+  email or in-app message through Braze, Netmera, Firebase or Dengage, update a CRM or ERP
+  record, undo an earlier change, or approve, reject or cancel a change that is waiting —
+  and only when the person asked for that change. It carries the approval-first write
+  flow: propose the write, show the person the preview, execute only after they approve,
+  report the outcome, and undo through a new proposal. Nothing runs without the person's
+  approval. Do not use it to answer what the numbers are or to build a report; those are
+  orphex-analyst and orphex-reporting. Where the plan or workspace has no writes switched
+  on, it says what the server says and changes nothing.
 ---
 
 # Orphex actions
