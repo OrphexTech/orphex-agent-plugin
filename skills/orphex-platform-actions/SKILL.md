@@ -2,14 +2,14 @@
 name: orphex-platform-actions
 description: >-
   Route a change the person asked for that names one platform to the Orphex guide that
-  documents that platform's own change flows — TikTok, Criteo, Pipedrive, RevenueCat,
-  Trendyol, Hepsiburada, n11, Amazon seller and the other providers whose changes have a
-  guide of their own — and to the shared guides on reading before a write and on the
-  approval handshake. Use it together with orphex-actions, which carries the approval-first
-  write flow; this file only names which guide to open. Each guide states the changes it
-  covers, the reads its flow starts from, what each change takes and what cannot be taken
-  back. On a connection without writes these guides are not listed, and nothing here makes
-  a change.
+  documents that platform's own change flows — TikTok, Criteo, DV360, Pipedrive,
+  RevenueCat, Braze, Netmera, Trendyol, Hepsiburada, n11, Amazon seller and the other
+  providers whose changes have a guide of their own — and to the shared guides on reading
+  before a write and on the approval handshake. Use it together with orphex-actions, which
+  carries the approval-first write flow; this file only names which guide to open. Each
+  guide states the changes it covers, the reads its flow starts from, what each change
+  takes and what cannot be taken back. On a connection without writes these guides are
+  not listed, and nothing here makes a change.
 ---
 
 # Orphex platform actions
