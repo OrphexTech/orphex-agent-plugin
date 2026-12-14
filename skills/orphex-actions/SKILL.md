@@ -159,6 +159,7 @@ Each line is one `skill` entry: its id, then a sample of the Turkish and English
 - `braze_send_schedule_v1` — braze mesajını zamanla; schedule a braze canvas send
 - `braze_send_v1` — braze mesajı gönder; update a braze live activity
 - `budget_change_v1` — günlük bütçeyi güncelle; set a new daily budget
+- `creative_to_ad_account_v1` — üretilen kreatif; generated ad
 - `creative_video_edit_v1` — videonun arka planını değiştir; edit the video in an ad
 - `dengage_audience_send_v1` — dengage push kampanyası gönder; trigger a dengage automated flow
 - `dengage_commerce_record_write_v1` — dengage ürün kayıtlarını güncelle; delete a dengage order
