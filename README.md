@@ -57,7 +57,7 @@ carries the approval-first flow for making a change you ask for, such as a budge
 bid or a campaign's status: Claude shows you a preview, waits for your approval, and
 only then makes the change.
 
-- Five skills, written as plain Markdown instructions:
+- Six skills, written as plain Markdown instructions:
   - `orphex-actions` — makes a change you ask for, such as pausing or enabling a
     campaign, changing a budget or a bid, creating a campaign, ad set or ad, adding
     negative keywords, uploading media, changing Tag Manager, GA4, Merchant Center,
@@ -65,6 +65,10 @@ only then makes the change.
     or marketplace, sending a push, email or in-app message to your customers, updating a
     CRM or ERP record, or undoing an earlier change, through the approval-first flow
     described below.
+  - `orphex-action-procedures` — routes a change that has a step-by-step procedure of
+    its own, such as adding a user to a Merchant Center account or installing a tag
+    through Tag Manager, to that procedure, which `orphex-actions` then follows through
+    the same approval-first flow.
   - `orphex-analyst` — answers questions about what the numbers are, why they moved
     and what to do about it, and routes each one to the prepared method that fits.
   - `orphex-platform-actions` — routes a change you ask for on one named platform, such
@@ -104,6 +108,10 @@ that handles it.
 - "Set the price of SKU 'TS-042' in our Trendyol store to 249.90, and show me the change
   first." — a change on one named platform, routed by `orphex-platform-actions` to the
   Trendyol change guide and made by `orphex-actions` after you approve the preview.
+- "Add ayse@example.com to our Merchant Center account as a standard user." — a change
+  with a step-by-step procedure of its own, routed by `orphex-action-procedures` to the
+  Merchant Center account procedure and made by `orphex-actions` after you approve the
+  preview.
 - "Raise the daily budget of the 'Summer Sale' Meta campaign from 100 to 120, and show
   me the change before you apply it." — a change, made by `orphex-actions`: Claude shows
   the before-and-after preview and applies it only after you approve.

@@ -188,15 +188,17 @@ Each line is one `guide` entry: its id, then a sample of the Turkish and English
 - `agent_setup_questions_v1` — ajan hangi kurulum sorularını soruyor; where is a setup answer saved
 - `brand_memory_usage_v1` — marka hafızası; which notes apply to this change
 - `change_history_read_v1` — ne değişti; who paused my campaign
+- `competitor_activity_v1` — rakipler ne yayınlıyor; what is our visibility share against competitors
 - `creative_fatigue_diagnosis_v1` — kreatif yorgunluğu; creative fatigue
 - `ga4_ads_audience_health_v1` — GA4 kitleleri Google Ads'te 0 görünüyor; remarketing list is empty
 - `ga4_attribution_paths_v1` — GA4 key event atıf yolu; why do paths not match the GA4 screen
+- `merchant_center_product_fix_v1` — reddedilen ürünü düzelt; get a rejected product approved again
 - `monthly_native_performance_summary_v1` — native monthly performance summary; aylık native performans özeti
 - `native_account_measurement_review_v1` — native account measurement review; native hesap ölçüm incelemesi
 - `native_pacing_spend_review_v1` — native spend pacing review; native bütçe pacing incelemesi
 - `new_account_orientation_v1` — hesabı tanı; what is connected in this workspace
 - `orphex_aggregation_doctrine_v1` — toplam roas nasıl hesaplanıyor; what does basis mean
-- `orphex_attribution_doctrine_v1` — conversions neyi sayıyor; why is the mmp install count different
+- `orphex_attribution_doctrine_v1` — conversions neyi sayıyor; which source should I trust for which decision
 - `orphex_currency_doctrine_v1` — kur çevrimi yapılıyor mu; why does orphex differ from the platform
 - `orphex_decision_evidence_doctrine_v1` — hangi pencereye göre karar veriyorsun; what should I check before pausing a keyword
 - `orphex_evidence_and_claims_doctrine_v1` — bu rakam ölçülmüş mü yoksa varsayım mı; is this measured or assumed
@@ -216,6 +218,7 @@ Each line is one `guide` entry: its id, then a sample of the Turkish and English
 - `routine_scorecard_off_track_check_v1` — scorecard hedef rutini; check my kpi targets every week
 - `routines_runner_v1` — rutinlerimi çalıştır; what routines are due now
 - `setup_advisor_v1` — hangi rutinleri kurmalıyım; setup advisor for routines and agents
+- `shopify_cohort_ltv_by_channel_v1` — kanal bazında CAC ve LTV; Shopify cohort LTV
 - `subscription_catalog_state_v1` — revenuecat ürün arşivle; revenuecat catalog state
 - `subscription_customers_audiences_v1` — revenuecat müşteri ayrıntısı; revenuecat audience preview
 - `subscription_economics_v1` — abonelik geliri; subscription retention
