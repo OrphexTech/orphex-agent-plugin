@@ -113,6 +113,7 @@ Each line is one `skill` entry: its id, then a sample of the Turkish and English
 - `meta_business_portfolio_assets_v1` — Meta Business portföyünü oku; read a Meta Business portfolio
 - `meta_catalog_feed_write_v1` — Meta katalog oluştur; manage a meta catalog and its feeds
 - `meta_pixel_signals_sharing_write_v1` — Meta pikselini oluştur veya paylaş; read meta business signals and sharing requests
+- `meta_whatsapp_templates_v1` — WhatsApp şablonlarını listele; read whatsapp messaging cost
 - `nebim_write_v1` — nebim müşteri ekle; create a nebim sales invoice
 - `netmera_app_objects_v1` — netmera segment oluştur; save a netmera notification definition
 - `netmera_person_data_v1` — netmera kullanıcı profili oku; mark a netmera inbox message read
