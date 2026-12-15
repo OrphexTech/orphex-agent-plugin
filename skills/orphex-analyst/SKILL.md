@@ -209,13 +209,16 @@ Each line is one `guide` entry: its id, then a sample of the Turkish and English
 - `roas_drop_diagnosis_v1` — ROAS düştü; how do I diagnose a ROAS drop
 - `routine_budget_ceiling_check_v1` — bütçe sınırı rutini; google account budget running out check
 - `routine_disapproved_ads_check_v1` — reddedilen reklam rutini; scheduled check for rejected ads
+- `routine_experiment_result_watch_v1` — deney sonucu izleme rutini; watch my platform experiments
 - `routine_external_change_check_v1` — platform dışı değişiklik rutini; daily change history check
 - `routine_fired_alerts_triage_v1` — tetiklenen alarmlar rutini; which alerts fired since yesterday
 - `routine_impact_analysis_review_v1` — etki analizi rutini; did my impact analysis find an effect
+- `routine_pacing_goal_check_v1` — hedefe göre tempo rutini; roas target pacing routine
 - `routine_peak_sale_campaign_readiness_v1` — black friday kampanya hazırlık rutini; peak sale campaign setup check
 - `routine_peak_sale_live_watch_v1` — black friday canlı izleme rutini; cyber monday live campaign watch
 - `routine_peak_sale_tracking_readiness_v1` — black friday ölçüm hazırlık rutini; peak sale measurement readiness check
 - `routine_scorecard_off_track_check_v1` — scorecard hedef rutini; check my kpi targets every week
+- `routine_weekly_sheet_report_v1` — haftalık tablo raporu rutini; weekly sheets export
 - `routines_runner_v1` — rutinlerimi çalıştır; what routines are due now
 - `setup_advisor_v1` — hangi rutinleri kurmalıyım; setup advisor for routines and agents
 - `shopify_cohort_ltv_by_channel_v1` — kanal bazında CAC ve LTV; Shopify cohort LTV
