@@ -54,6 +54,7 @@ the request's own status, and undoing through a new proposal — is `orphex-acti
 Each line is one `guide` entry: its id, then a sample of the Turkish and English phrases that indicate it.
 
 - `action_handshake_v1` — onay bekleyen değişiklik; ask a reviewer
+- `action_limits_v1` — büyük bütçe artışı onaysız olmasın; which approval rules are in force
 - `braze_reads_v1` — braze ile neler yapılabilir; braze official mcp server
 - `challenger_agent_v1` — itirazcı ajan yaz; leave a note on a proposal waiting for approval
 - `netmera_lanes_v1` — netmera ile neler yapılabilir; netmera campaign list
