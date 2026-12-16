@@ -59,7 +59,7 @@ Each line is one `skill` entry: its id, then a sample of the Turkish and English
 - `akinon_catalog_write_v1` — Akinon fiyat güncelle; set akinon stock
 - `braze_catalog_write_v1` — braze katalog oluştur; replace a braze catalog item
 - `braze_content_write_v1` — braze content block oluştur; update a braze translation
-- `braze_data_objects_v1` — braze veri nesnesi tiplerini listele; link a user to a braze data object
+- `braze_data_objects_v1` — braze veri nesnesi tiplerini listele; bulk upsert or delete braze data objects
 - `braze_delete_v1` — braze kullanıcısını sil; delete braze catalog items
 - `braze_person_data_v1` — braze kullanıcı profilini oku; export the braze global control group
 - `braze_person_write_v1` — braze kullanıcı özelliklerini güncelle; start a braze cdi sync
