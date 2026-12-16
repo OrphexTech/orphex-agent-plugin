@@ -202,8 +202,9 @@ Each line is one `guide` entry: its id, then a sample of the Turkish and English
 - `orphex_currency_doctrine_v1` — kur çevrimi yapılıyor mu; why does orphex differ from the platform
 - `orphex_decision_evidence_doctrine_v1` — hangi pencereye göre karar veriyorsun; what should I check before pausing a keyword
 - `orphex_evidence_and_claims_doctrine_v1` — bu rakam ölçülmüş mü yoksa varsayım mı; is this measured or assumed
-- `orphex_freshness_and_windows_doctrine_v1` — veri ne kadar güncel; what does as_of mean
+- `orphex_freshness_and_windows_doctrine_v1` — veri ne kadar güncel; what does data_through mean
 - `orphex_source_routing_v1` — orphex'te veri yok; which source answers this
+- `orphex_stored_data_v1` — orphex'te kayıtlı veri; what does as_of mean
 - `plan_read_v1` — planım ne; upgrade my plan
 - `read_guidance_v1` — bir sonraki adımı öner; next step after this report
 - `roas_drop_diagnosis_v1` — ROAS düştü; how do I diagnose a ROAS drop
