@@ -12,7 +12,29 @@
       "name": "orphex",
       "source": "./",
       "description": "Method, routing and an approval-first change flow for the Orphex advertising-analytics MCP connection: how to find a capability, address a workspace, read the metric vocabulary before the numbers, which prepared method or report template answers an intent, and how to make a change the person asks for — preview, their explicit approval, then the change.",
-      "version": "1.0.114",
+      "version": "1.0.115",
+      "author": {
+        "name": "Orphex",
+        "url": "https://orphex.co"
+      },
+      "category": "data"
+    },
+    {
+      "name": "orphex-meta-ads",
+      "source": "./plugins/meta-ads",
+      "description": "Work with Meta Ads (Facebook and Instagram ads) through your Orphex account: pick the ad account, read live performance and build reports, audit campaigns, audiences and creatives, and change a campaign's status, budget, bid or targeting. Every change is shown as a preview first and made only after you approve it.",
+      "version": "1.0.115",
+      "author": {
+        "name": "Orphex",
+        "url": "https://orphex.co"
+      },
+      "category": "data"
+    },
+    {
+      "name": "orphex-google-ads",
+      "source": "./plugins/google-ads",
+      "description": "Work with Google Ads through your Orphex account: pick the account, read live performance and build reports, audit campaigns, search terms and Performance Max asset groups, add negative keywords, and change a campaign's status, budget or bidding. Every change is shown as a preview first and made only after you approve it.",
+      "version": "1.0.115",
       "author": {
         "name": "Orphex",
         "url": "https://orphex.co"

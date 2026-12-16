@@ -1,0 +1,29 @@
+{
+  "name": "orphex-google-ads",
+  "displayName": "Google Ads by Orphex",
+  "version": "1.0.115",
+  "description": "Work with Google Ads through your Orphex account: pick the account, read live performance and build reports, audit campaigns, search terms and Performance Max asset groups, add negative keywords, and change a campaign's status, budget or bidding. Every change is shown as a preview first and made only after you approve it.",
+  "author": {
+    "name": "Orphex",
+    "url": "https://orphex.co"
+  },
+  "repository": "https://github.com/OrphexTech/orphex-agent-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "google ads",
+    "search ads",
+    "performance max",
+    "advertising",
+    "ppc",
+    "sem",
+    "campaign management",
+    "reporting",
+    "orphex",
+    "mcp"
+  ],
+  "homepage": "https://mcp.orphex.co/google-ads",
+  "documentationUrl": "https://mcp.orphex.co/skills/docs",
+  "supportUrl": "https://mcp.orphex.co/support",
+  "privacyPolicyUrl": "https://orphex.co/en/privacy-policy",
+  "termsOfServiceUrl": "https://orphex.co/en/terms-of-service"
+}
