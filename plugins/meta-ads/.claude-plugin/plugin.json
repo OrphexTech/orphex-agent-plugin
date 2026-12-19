@@ -1,7 +1,7 @@
 {
   "name": "orphex-meta-ads",
   "displayName": "Meta Ads by Orphex",
-  "version": "1.0.115",
+  "version": "1.0.116",
   "description": "Work with Meta Ads (Facebook and Instagram ads) through your Orphex account: pick the ad account, read live performance and build reports, audit campaigns, audiences and creatives, and change a campaign's status, budget, bid or targeting. Every change is shown as a preview first and made only after you approve it.",
   "author": {
     "name": "Orphex",

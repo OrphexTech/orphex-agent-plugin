@@ -190,6 +190,7 @@ Each line is one `guide` entry: its id, then a sample of the Turkish and English
 - `change_history_read_v1` — ne değişti; who paused my campaign
 - `competitor_activity_v1` — rakipler ne yayınlıyor; what is our visibility share against competitors
 - `creative_fatigue_diagnosis_v1` — kreatif yorgunluğu; creative fatigue
+- `criteo_optimization_v1` — Criteo optimizasyonu; criteo optimization
 - `ga4_ads_audience_health_v1` — GA4 kitleleri Google Ads'te 0 görünüyor; remarketing list is empty
 - `ga4_attribution_paths_v1` — GA4 key event atıf yolu; why do paths not match the GA4 screen
 - `merchant_center_product_fix_v1` — reddedilen ürünü düzelt; get a rejected product approved again
@@ -205,6 +206,7 @@ Each line is one `guide` entry: its id, then a sample of the Turkish and English
 - `orphex_freshness_and_windows_doctrine_v1` — veri ne kadar güncel; what does data_through mean
 - `orphex_source_routing_v1` — orphex'te veri yok; which source answers this
 - `orphex_stored_data_v1` — orphex'te kayıtlı veri; what does as_of mean
+- `paid_media_campaign_review_v1` — kampanyayı değerlendir ne yapmalıyım; should this campaign get more or less budget
 - `plan_read_v1` — planım ne; upgrade my plan
 - `read_guidance_v1` — bir sonraki adımı öner; next step after this report
 - `roas_drop_diagnosis_v1` — ROAS düştü; how do I diagnose a ROAS drop
