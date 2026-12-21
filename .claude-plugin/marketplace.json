@@ -1,0 +1,34 @@
+{
+  "name": "orphex-platforms",
+  "owner": {
+    "name": "Orphex",
+    "url": "https://orphex.co"
+  },
+  "metadata": {
+    "description": "One plugin per ad platform, by Orphex: Meta Ads by Orphex and Google Ads by Orphex. Each connects to your Orphex account and makes a change only after you approve it."
+  },
+  "plugins": [
+    {
+      "name": "orphex-meta-ads",
+      "source": "./plugins/meta-ads",
+      "description": "Work with Meta Ads (Facebook and Instagram ads) through your Orphex account: pick the ad account, read live performance and build reports, audit campaigns, audiences and creatives, and change a campaign's status, budget, bid or targeting. Every change is shown as a preview first and made only after you approve it.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Orphex",
+        "url": "https://orphex.co"
+      },
+      "category": "data"
+    },
+    {
+      "name": "orphex-google-ads",
+      "source": "./plugins/google-ads",
+      "description": "Work with Google Ads through your Orphex account: pick the account, read live performance and build reports, audit campaigns, search terms and Performance Max asset groups, add negative keywords, and change a campaign's status, budget or bidding. Every change is shown as a preview first and made only after you approve it.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Orphex",
+        "url": "https://orphex.co"
+      },
+      "category": "data"
+    }
+  ]
+}

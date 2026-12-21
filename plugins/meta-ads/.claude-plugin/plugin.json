@@ -1,0 +1,29 @@
+{
+  "name": "orphex-meta-ads",
+  "displayName": "Meta Ads by Orphex",
+  "version": "1.0.0",
+  "description": "Work with Meta Ads (Facebook and Instagram ads) through your Orphex account: pick the ad account, read live performance and build reports, audit campaigns, audiences and creatives, and change a campaign's status, budget, bid or targeting. Every change is shown as a preview first and made only after you approve it.",
+  "author": {
+    "name": "Orphex",
+    "url": "https://orphex.co"
+  },
+  "repository": "https://github.com/OrphexTech/orphex-agent-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "meta ads",
+    "facebook ads",
+    "instagram ads",
+    "advertising",
+    "ppc",
+    "paid social",
+    "campaign management",
+    "reporting",
+    "orphex",
+    "mcp"
+  ],
+  "homepage": "https://mcp.orphex.co/meta-ads",
+  "documentationUrl": "https://mcp.orphex.co/skills/docs",
+  "supportUrl": "https://mcp.orphex.co/support",
+  "privacyPolicyUrl": "https://orphex.co/en/privacy-policy",
+  "termsOfServiceUrl": "https://orphex.co/en/terms-of-service"
+}
