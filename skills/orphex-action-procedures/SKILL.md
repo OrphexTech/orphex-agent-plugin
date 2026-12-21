@@ -108,6 +108,7 @@ Each line is one `skill` entry: its id, then a sample of the Turkish and English
 - `merchant_center_product_input_write_v1` — merchant center ürün ekle; upload a product to a merchant center data source
 - `merchant_center_promotion_write_v1` — merchant center promosyon oluştur; merchant center promosyonunu güncelle
 - `merchant_center_region_write_v1` — merchant center bölgesi oluştur; create merchant center regions in bulk
+- `merchant_center_ucp_write_v1` — merchant center ucp ayarları; delete the ucp checkout credential
 - `meta_business_finance_write_v1` — Meta Business kredi hattı ve faturalarını oku; rename or delete a meta invoice group
 - `meta_business_people_access_v1` — Meta Business'a kişi davet et; meta business people and access
 - `meta_business_portfolio_assets_v1` — Meta Business portföyünü oku; read a Meta Business portfolio
