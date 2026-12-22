@@ -83,7 +83,7 @@ Each line is one `guide` entry: its id, then a sample of the Turkish and English
 - `platform_reads_amazon_seller_wallet_invoices_v1` — amazon cüzdan bakiyem; delivery by amazon invoice status
 - `platform_reads_amazon_seller_warehousing_v1` — amazon awd stok; amazon warehousing and distribution
 - `platform_reads_app_store_v1` — App Store Connect uygulamalarını listele; read average App Store rating without review text
-- `platform_reads_apple_ads_activity_v1` — Apple Ads performans; Apple Ads async rapor
+- `platform_reads_apple_ads_activity_v1` — Apple Ads performans; who changed my apple ads campaign
 - `platform_reads_apple_ads_v1` — apple ads; Apple Ads app screenshots and previews
 - `platform_reads_appsflyer_activity_v1` — appsflyer performans; revenue by acquisition date
 - `platform_reads_appsflyer_v1` — appsflyer; what changed in appsflyer
