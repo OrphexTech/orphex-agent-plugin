@@ -186,6 +186,7 @@ Each line is one `guide` entry: its id, then a sample of the Turkish and English
 - `agent_coordinator_protocol_v1` — koordinatör ajan nasıl çalışır; what happened to yesterday's proposals
 - `agent_run_protocol_v1` — ajan koşusu nasıl başlar ve biter; budget agent or bid agent for this campaign
 - `agent_setup_questions_v1` — ajan hangi kurulum sorularını soruyor; where is a setup answer saved
+- `brand_memory_setup_v1` — marka hafızasını aç; what should my brand terms be
 - `brand_memory_usage_v1` — marka hafızası; which notes apply to this change
 - `change_history_read_v1` — ne değişti; who paused my campaign
 - `competitor_activity_v1` — rakipler ne yayınlıyor; what is our visibility share against competitors
