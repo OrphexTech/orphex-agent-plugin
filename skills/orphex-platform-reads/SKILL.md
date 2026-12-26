@@ -71,6 +71,7 @@ Each line is one `guide` entry: its id, then a sample of the Turkish and English
 - `platform_management_reads_activity_v1` — canlı performans oku; filter performance rows
 - `platform_management_reads_structure_v1` — reklam hesaplarını listele; read an account currency and timezone
 - `platform_management_reads_v1` — canlı platform okuması; which provider serves what
+- `platform_reads_adform_v1` — adform advertisers; adform hesapları
 - `platform_reads_adjust_activity_v1` — install sayısı; mmp attribution read
 - `platform_reads_adjust_segments_v1` — Adjust haftalık kırılım; installs by source app
 - `platform_reads_adjust_v1` — adjust; adjust partner forwarding
