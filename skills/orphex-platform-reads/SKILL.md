@@ -75,6 +75,7 @@ Each line is one `guide` entry: its id, then a sample of the Turkish and English
 - `platform_reads_adjust_activity_v1` — install sayısı; mmp attribution read
 - `platform_reads_adjust_segments_v1` — Adjust haftalık kırılım; installs by source app
 - `platform_reads_adjust_v1` — adjust; adjust partner forwarding
+- `platform_reads_ahrefs_v1` — ahrefs; ahrefs api birimi
 - `platform_reads_akinon_v1` — akinon ürünlerim; connected akinon stores
 - `platform_reads_amazon_ads_dsp_v1` — amazon dsp hedefleme; amazon dsp campaign insights
 - `platform_reads_amazon_ads_v1` — amazon reklam performansı; amazon ads metrics
@@ -89,7 +90,7 @@ Each line is one `guide` entry: its id, then a sample of the Turkish and English
 - `platform_reads_appsflyer_activity_v1` — appsflyer performans; revenue by acquisition date
 - `platform_reads_appsflyer_v1` — appsflyer; what changed in appsflyer
 - `platform_reads_bing_v1` — microsoft ads; microsoft ads reklam onay durumu
-- `platform_reads_brevo_v1` — brevo kampanyaları; brevo consent groups
+- `platform_reads_brevo_v1` — brevo kampanyaları; brevo attributed revenue
 - `platform_reads_criteo_structure_v1` — Criteo reklamveren listesi; criteo entity settings
 - `platform_reads_criteo_v1` — criteo performans; compare criteo with another channel
 - `platform_reads_dengage_activity_v1` — dengage gönderim sayıları; dengage instant push report
@@ -98,7 +99,7 @@ Each line is one `guide` entry: its id, then a sample of the Turkish and English
 - `platform_reads_emarsys_v1` — emarsys campaigns; emarsys segmentleri
 - `platform_reads_firebase_v1` — firebase projesi; firebase audiences
 - `platform_reads_google_activity_v1` — Google performans oku; which keyword match type performed
-- `platform_reads_google_ad_manager_v1` — google ad manager siparişleri; paused gam line items
+- `platform_reads_google_ad_manager_v1` — google ad manager siparişleri; mcm child publisher earnings
 - `platform_reads_google_analytics_activity_v1` — analytics oturum verisi; GA4 attribution paths
 - `platform_reads_google_analytics_segments_v1` — GA4 hangi metrikleri destekliyor; list ga4 dimensions and metrics
 - `platform_reads_google_analytics_v1` — ga4; which app does this GA4 property measure
@@ -117,7 +118,7 @@ Each line is one `guide` entry: its id, then a sample of the Turkish and English
 - `platform_reads_klaviyo_v1` — klaviyo campaigns; klaviyo kampanyaları
 - `platform_reads_linkedin_activity_v1` — linkedin spend; linkedin ad level report
 - `platform_reads_linkedin_v1` — linkedin; linkedin kitleleri
-- `platform_reads_mailchimp_v1` — mailchimp accounts; mailchimp kampanyaları
+- `platform_reads_mailchimp_v1` — mailchimp accounts; mailchimp raporları
 - `platform_reads_merchant_center_structure_v1` — merchant center alt hesapları; merchant center availability
 - `platform_reads_merchant_center_v1` — merchant center; merchant center conversion value
 - `platform_reads_meta_activity_v1` — Meta performans oku; how many purchases on meta
