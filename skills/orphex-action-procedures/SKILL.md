@@ -67,6 +67,8 @@ Each line is one `skill` entry: its id, then a sample of the Turkish and English
 - `braze_send_v1` — braze mesajı gönder; update a braze live activity
 - `brevo_contact_structure_write_v1` — brevo listesi oluştur; create a brevo consent group
 - `brevo_content_write_v1` — brevo kampanya taslağı oluştur; preview a brevo template
+- `brevo_crm_write_v1` — brevo şirket ekle; brevo deal attribute
+- `brevo_people_write_v1` — brevo kişi ekle; write brevo custom object records
 - `dengage_audience_send_v1` — dengage push kampanyası gönder; trigger a dengage automated flow
 - `dengage_commerce_record_write_v1` — dengage ürün kayıtlarını güncelle; delete a dengage order
 - `dengage_contact_write_v1` — dengage kişileri toplu güncelle; write iys permissions to dengage contacts
@@ -95,6 +97,10 @@ Each line is one `skill` entry: its id, then a sample of the Turkish and English
 - `google_analytics_property_settings_write_v1` — GA4 attribution ayarlarını değiştir; change GA4 reporting identity
 - `google_analytics_property_write_v1` — GA4 custom dimension oluştur; create a GA4 custom dimension
 - `google_analytics_skan_schema_write_v1` — GA4 iOS dönüşüm değerlerini yapılandır; remove an iOS conversion schema from a GA4 stream
+- `google_business_profile_access_write_v1` — google işletme profiline yönetici ekle; delete a google business location
+- `google_business_profile_content_write_v1` — google işletme profilinde gönderi paylaş; delete a google business profile post
+- `google_business_profile_location_write_v1` — google işletme bilgilerimi güncelle; update the menu on my google business profile
+- `google_business_profile_review_reply_v1` — google yorumuna yanıt ver; delete my reply to a google review
 - `ikas_campaign_write_v1` — ikas kampanyası oluştur; generate ikas coupon codes
 - `ikas_catalog_write_v1` — ikas kategori ekle; set ikas stock
 - `insider_catalog_write_v1` — Insider kataloğuna ürün yükle; add a locale to the insider catalog
@@ -128,6 +134,20 @@ Each line is one `skill` entry: its id, then a sample of the Turkish and English
 - `singular_fraud_rule_change_v1` — Singular fraud kuralı ekle; edit a singular fraud rule
 - `singular_publisher_blacklist_change_v1` — Singular publisher blacklist'e ekle; block a publisher's installs in singular
 - `singular_tracking_link_create_v1` — Singular tracking link oluştur; make a custom singular link
+- `stripe_access_write_v1` — stripe webhook ekle; refresh a linked bank account in stripe
+- `stripe_catalog_write_v1` — stripe ürün ekle; archive a stripe product
+- `stripe_checkout_write_v1` — stripe ödeme linki oluştur; register a domain for apple pay in stripe
+- `stripe_connect_write_v1` — stripe bağlı hesap aç; stripe account risk evaluation
+- `stripe_customer_write_v1` — stripe müşteri ekle; stripe billing credits
+- `stripe_dispute_fraud_write_v1` — stripe itiraza cevap ver; check fraud risk with stripe radar
+- `stripe_invoice_write_v1` — stripe fatura oluştur; add a line to a stripe invoice
+- `stripe_issuing_write_v1` — stripe kart çıkar; stripe card design
+- `stripe_money_write_v1` — stripe bakiyesini çek; order stripe climate
+- `stripe_payment_write_v1` — stripe iade yap; record an offline payment in stripe
+- `stripe_quote_tax_write_v1` — stripe teklif oluştur; add a stripe tax id
+- `stripe_subscription_write_v1` — stripe abonelik başlat; stripe usage alert
+- `stripe_terminal_write_v1` — stripe terminal okuyucu ekle; tap to pay on iphone terms
+- `stripe_treasury_write_v1` — stripe treasury ödeme yap; stripe treasury transfer
 - `tag_manager_change_v1` — Tag Manager'da değişiklik yayınla; publish a Tag Manager container version
 - `tag_manager_platform_tag_install_v1` — GTM'e platform etiketi kur; install a pixel from the Tag Manager community template gallery
 - `tiktok_smart_plus_value_rule_set_v1` — TikTok value rule set oluştur; create a tiktok value rule set
