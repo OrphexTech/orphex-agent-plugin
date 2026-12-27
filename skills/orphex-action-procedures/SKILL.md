@@ -65,6 +65,8 @@ Each line is one `skill` entry: its id, then a sample of the Turkish and English
 - `braze_person_write_v1` — braze kullanıcı özelliklerini güncelle; start a braze cdi sync
 - `braze_send_schedule_v1` — braze mesajını zamanla; schedule a braze canvas send
 - `braze_send_v1` — braze mesajı gönder; update a braze live activity
+- `brevo_contact_structure_write_v1` — brevo listesi oluştur; create a brevo consent group
+- `brevo_content_write_v1` — brevo kampanya taslağı oluştur; preview a brevo template
 - `dengage_audience_send_v1` — dengage push kampanyası gönder; trigger a dengage automated flow
 - `dengage_commerce_record_write_v1` — dengage ürün kayıtlarını güncelle; delete a dengage order
 - `dengage_contact_write_v1` — dengage kişileri toplu güncelle; write iys permissions to dengage contacts
