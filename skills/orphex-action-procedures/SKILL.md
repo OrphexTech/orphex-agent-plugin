@@ -55,6 +55,20 @@ the request's own status, and undoing through a new proposal — is `orphex-acti
 Each line is one `skill` entry: its id, then a sample of the Turkish and English phrases that indicate it.
 
 - `action_recovery_v1` — değişikliği geri al; list requests awaiting approval
+- `activecampaign_account_setup_write_v1` — activecampaign marka kiti oluştur; move an activecampaign user to a group
+- `activecampaign_audience_write_v1` — activecampaign listesi oluştur; block email domains on an activecampaign form
+- `activecampaign_automation_write_v1` — activecampaign otomasyonunu aç; add a contact to an activecampaign automation
+- `activecampaign_campaign_write_v1` — activecampaign kampanyası oluştur; split test an activecampaign campaign
+- `activecampaign_crm_settings_write_v1` — activecampaign satış hattı oluştur; activecampaign crm calendar feed
+- `activecampaign_crm_write_v1` — activecampaign fırsat oluştur; add a note to an activecampaign deal
+- `activecampaign_custom_object_write_v1` — activecampaign özel nesne oluştur; update an activecampaign custom object record
+- `activecampaign_field_write_v1` — activecampaign özel alan oluştur; change an activecampaign sender address
+- `activecampaign_message_write_v1` — activecampaign sms gönder; assign an activecampaign whatsapp conversation
+- `activecampaign_people_write_v1` — activecampaign kişi ekle; add a note to an activecampaign contact
+- `activecampaign_send_v1` — activecampaign kampanyasını gönder; resume an activecampaign campaign
+- `activecampaign_sms_registration_write_v1` — activecampaign sms kaydı yap; submit activecampaign sms registration
+- `activecampaign_store_write_v1` — activecampaign mağaza bağla; test activecampaign browse abandonment
+- `activecampaign_tracking_write_v1` — activecampaign site takibini aç; set an activecampaign goal target
 - `akinon_campaign_write_v1` — Akinon kampanyası oluştur; generate akinon voucher codes
 - `akinon_catalog_write_v1` — Akinon fiyat güncelle; set akinon stock
 - `braze_catalog_write_v1` — braze katalog oluştur; replace a braze catalog item
@@ -65,10 +79,17 @@ Each line is one `skill` entry: its id, then a sample of the Turkish and English
 - `braze_person_write_v1` — braze kullanıcı özelliklerini güncelle; start a braze cdi sync
 - `braze_send_schedule_v1` — braze mesajını zamanla; schedule a braze canvas send
 - `braze_send_v1` — braze mesajı gönder; update a braze live activity
+- `brevo_automation_build_v1` — brevo otomasyonu oluştur; brevo welcome flow
+- `brevo_campaign_send_v1` — brevo kampanyasını gönder; delete a brevo campaign
 - `brevo_contact_structure_write_v1` — brevo listesi oluştur; create a brevo consent group
 - `brevo_content_write_v1` — brevo kampanya taslağı oluştur; preview a brevo template
 - `brevo_crm_write_v1` — brevo şirket ekle; brevo deal attribute
+- `brevo_loyalty_setup_v1` — brevo sadakat programı oluştur; change when brevo loyalty points expire
+- `brevo_message_send_v1` — brevo ile tek kişiye e-posta gönder; reply in brevo conversations
 - `brevo_people_write_v1` — brevo kişi ekle; write brevo custom object records
+- `brevo_shop_write_v1` — brevo e-ticareti aç; add coupon codes to brevo
+- `brevo_shopper_write_v1` — brevo istek listesi; delete a brevo payment request
+- `brevo_suppression_cleanup_v1` — brevo engelli kişiyi aç; delete an unused brevo template
 - `dengage_audience_send_v1` — dengage push kampanyası gönder; trigger a dengage automated flow
 - `dengage_commerce_record_write_v1` — dengage ürün kayıtlarını güncelle; delete a dengage order
 - `dengage_contact_write_v1` — dengage kişileri toplu güncelle; write iys permissions to dengage contacts
@@ -104,6 +125,15 @@ Each line is one `skill` entry: its id, then a sample of the Turkish and English
 - `ikas_campaign_write_v1` — ikas kampanyası oluştur; generate ikas coupon codes
 - `ikas_catalog_write_v1` — ikas kategori ekle; set ikas stock
 - `insider_catalog_write_v1` — Insider kataloğuna ürün yükle; add a locale to the insider catalog
+- `mailchimp_account_setup_write_v1` — mailchimp webhook ekle; cancel a mailchimp batch
+- `mailchimp_audience_write_v1` — mailchimp kitle oluştur; create a mailchimp advanced segment
+- `mailchimp_automation_write_v1` — mailchimp otomasyonunu başlat; trigger a mailchimp customer journey
+- `mailchimp_campaign_write_v1` — mailchimp kampanya oluştur; comment on a mailchimp campaign
+- `mailchimp_content_write_v1` — mailchimp şablon oluştur; publish a mailchimp survey
+- `mailchimp_delete_v1` — mailchimp kampanyasını sil; remove someone from a mailchimp tag
+- `mailchimp_people_write_v1` — mailchimp kişi ekle; add people to a mailchimp segment
+- `mailchimp_send_v1` — mailchimp kampanyasını gönder; pause a mailchimp rss campaign
+- `mailchimp_store_write_v1` — mailchimp mağaza ekle; update a mailchimp order
 - `merchant_center_account_admin_write_v1` — merchant center kullanıcı ekle; which google cloud projects are registered with my merchant center account
 - `merchant_center_account_settings_write_v1` — merchant center programını aç; link merchant center to my google business profile
 - `merchant_center_conversion_source_write_v1` — merchant center dönüşüm kaynağı oluştur; restore a merchant center conversion source
@@ -145,6 +175,7 @@ Each line is one `skill` entry: its id, then a sample of the Turkish and English
 - `stripe_money_write_v1` — stripe bakiyesini çek; order stripe climate
 - `stripe_payment_write_v1` — stripe iade yap; record an offline payment in stripe
 - `stripe_quote_tax_write_v1` — stripe teklif oluştur; add a stripe tax id
+- `stripe_report_write_v1` — stripe rapor çalıştır; change stripe sigma sql
 - `stripe_subscription_write_v1` — stripe abonelik başlat; stripe usage alert
 - `stripe_terminal_write_v1` — stripe terminal okuyucu ekle; tap to pay on iphone terms
 - `stripe_treasury_write_v1` — stripe treasury ödeme yap; stripe treasury transfer
