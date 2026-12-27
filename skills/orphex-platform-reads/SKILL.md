@@ -104,11 +104,13 @@ Each line is one `guide` entry: its id, then a sample of the Turkish and English
 - `platform_reads_emarsys_v1` — emarsys campaigns; emarsys segmentleri
 - `platform_reads_firebase_v1` — firebase projesi; firebase audiences
 - `platform_reads_google_activity_v1` — Google performans oku; which keyword match type performed
+- `platform_reads_google_ad_manager_targeting_v1` — gam key values; ad manager content taxonomy categories
 - `platform_reads_google_ad_manager_v1` — google ad manager siparişleri; mcm child publisher invitation
 - `platform_reads_google_analytics_activity_v1` — analytics oturum verisi; GA4 attribution paths
 - `platform_reads_google_analytics_segments_v1` — GA4 hangi metrikleri destekliyor; list ga4 dimensions and metrics
 - `platform_reads_google_analytics_v1` — ga4; which app does this GA4 property measure
 - `platform_reads_google_assets_v1` — Google başlık hangi pozisyona pinli; which ads use this asset
+- `platform_reads_google_business_profile_v1` — google işletme profili performansı; what does google show for my business
 - `platform_reads_google_changes_v1` — Google değişiklik geçmişi; google recommendations
 - `platform_reads_google_conversions_v1` — dönüşüm hedefleri; when did a conversion setting change
 - `platform_reads_google_criteria_v1` — Google kampanya ülke kırılımı; which audience is profitable
@@ -155,6 +157,12 @@ Each line is one `guide` entry: its id, then a sample of the Turkish and English
 - `platform_reads_snapchat_changes_v1` — Snapchat değişiklik geçmişi; snapchat budget before and after
 - `platform_reads_snapchat_structure_v1` — Snapchat organizasyon; snapchat custom conversions
 - `platform_reads_snapchat_v1` — snapchat performans; snapchat ad account list
+- `platform_reads_stripe_balance_v1` — stripe bakiyesi; stripe financial accounts
+- `platform_reads_stripe_cards_v1` — stripe issuing kartları; stripe terminal locations
+- `platform_reads_stripe_connect_v1` — stripe bağlı hesaplar; stripe risk signals
+- `platform_reads_stripe_payments_v1` — stripe ödemeleri; stripe fraud reviews
+- `platform_reads_stripe_subscriptions_v1` — stripe abonelikleri; stripe upcoming invoice
+- `platform_reads_stripe_v1` — stripe ürünleri; what can orphex do with stripe
 - `platform_reads_taboola_v1` — taboola reklamları; taboola change history
 - `platform_reads_tag_manager_v1` — GTM container denetimi; is the GA4 tag installed in GTM
 - `platform_reads_ticimax_v1` — ticimax siparişlerim; ticimax üyeleri
