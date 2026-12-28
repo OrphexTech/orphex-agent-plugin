@@ -64,7 +64,7 @@ matches the platform.
 
 Each line is one `guide` entry: its id, then a sample of the Turkish and English phrases that indicate it.
 
-- `platform_reads_adform_v1` — adform advertisers; adform hesapları
+- `platform_reads_adform_v1` — adform advertisers; adform satır öğeleri
 - `platform_reads_amazon_ads_dsp_v1` — amazon dsp hedefleme; amazon dsp campaign insights
 - `platform_reads_amazon_ads_v1` — amazon reklam performansı; amazon ads metrics
 - `platform_reads_apple_ads_activity_v1` — Apple Ads performans; who changed my apple ads campaign
