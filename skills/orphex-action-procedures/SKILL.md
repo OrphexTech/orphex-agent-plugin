@@ -79,20 +79,21 @@ Each line is one `skill` entry: its id, then a sample of the Turkish and English
 - `braze_person_write_v1` — braze kullanıcı özelliklerini güncelle; start a braze cdi sync
 - `braze_send_schedule_v1` — braze mesajını zamanla; schedule a braze canvas send
 - `braze_send_v1` — braze mesajı gönder; update a braze live activity
-- `brevo_account_access_v1` — brevo kullanıcı davet et; create a brevo custom role
-- `brevo_account_setup_v1` — brevo gönderici ekle; change the brevo brand kit
+- `brevo_account_access_v1` — brevo kullanıcı davet et; invite a brevo user
+- `brevo_account_setup_v1` — brevo gönderici ekle; add a brevo sender
 - `brevo_automation_build_v1` — brevo otomasyonu oluştur; brevo welcome flow
 - `brevo_campaign_send_v1` — brevo kampanyasını gönder; delete a brevo campaign
-- `brevo_contact_structure_write_v1` — brevo listesi oluştur; create a brevo consent group
+- `brevo_contact_structure_write_v1` — brevo listesi oluştur; create a brevo list
 - `brevo_content_write_v1` — brevo kampanya taslağı oluştur; preview a brevo template
 - `brevo_crm_write_v1` — brevo şirket ekle; brevo deal attribute
-- `brevo_loyalty_member_v1` — brevo sadakat üyesi ekle; move a brevo loyalty member to another tier
-- `brevo_loyalty_setup_v1` — brevo sadakat programı oluştur; change when brevo loyalty points expire
+- `brevo_loyalty_member_v1` — brevo sadakat üyesi ekle; give loyalty points to a brevo member
+- `brevo_loyalty_setup_v1` — brevo sadakat programı oluştur; set up a brevo loyalty program
+- `brevo_master_account_v1` — brevo ana hesap; create a brevo sub account
 - `brevo_message_send_v1` — brevo ile tek kişiye e-posta gönder; reply in brevo conversations
-- `brevo_people_write_v1` — brevo kişi ekle; write brevo custom object records
-- `brevo_shop_write_v1` — brevo e-ticareti aç; add coupon codes to brevo
+- `brevo_people_write_v1` — brevo kişi ekle; add a contact to brevo
+- `brevo_shop_write_v1` — brevo e-ticareti aç; add products to brevo
 - `brevo_shopper_write_v1` — brevo istek listesi; delete a brevo payment request
-- `brevo_suppression_cleanup_v1` — brevo engelli kişiyi aç; delete an unused brevo template
+- `brevo_suppression_cleanup_v1` — brevo engelli kişiyi aç; unblock a contact in brevo
 - `dengage_audience_send_v1` — dengage push kampanyası gönder; trigger a dengage automated flow
 - `dengage_commerce_record_write_v1` — dengage ürün kayıtlarını güncelle; delete a dengage order
 - `dengage_contact_write_v1` — dengage kişileri toplu güncelle; write iys permissions to dengage contacts
