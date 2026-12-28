@@ -34,9 +34,10 @@ and the guides move without this package moving, so `skill_catalog` is what exis
 change.** A plan without writes lists none of these guides, which is the connection
 speaking and not an error to work around.
 
-A platform whose reads and changes are documented apart has its read guide under
-`orphex-platform-reads` and its change guide here; the change guide names the reads its
-flow starts from, so read those first when it says to.
+A platform whose reads and changes are documented apart has its change guide here and its
+read guide under `orphex-ad-platform-reads` for an ad platform or `orphex-platform-reads`
+for any other; the change guide names the reads its flow starts from, so read those first
+when it says to.
 
 ## Every change keeps the write discipline
 
@@ -90,6 +91,7 @@ Each line is one `guide` entry: its id, then a sample of the Turkish and English
 - **No flows.** The stepwise bodies live in `skill_read` and update server-side.
 - **No write discipline of its own.** Proposing, deciding and confirming a change are
   `orphex-actions`.
-- **No reads.** What a platform says right now is `orphex-platform-reads`.
+- **No reads.** What a platform says right now is `orphex-ad-platform-reads` for an ad
+  platform and `orphex-platform-reads` for any other.
 - **No eligibility.** Which platforms a workspace has connected, and whether its plan and
   settings allow changes, is decided per connection, never here.
