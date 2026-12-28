@@ -208,6 +208,7 @@ Each line is one `guide` entry: its id, then a sample of the Turkish and English
 - `plan_read_v1` — planım ne; upgrade my plan
 - `read_guidance_v1` — bir sonraki adımı öner; next step after this report
 - `roas_drop_diagnosis_v1` — ROAS düştü; how do I diagnose a ROAS drop
+- `search_console_bulk_export_v1` — search console bigquery aktarımı; last search console export
 - `shopify_cohort_ltv_by_channel_v1` — kanal bazında CAC ve LTV; Shopify cohort LTV
 - `subscription_catalog_state_v1` — revenuecat ürün arşivle; revenuecat catalog state
 - `subscription_customers_audiences_v1` — revenuecat müşteri ayrıntısı; revenuecat audience preview
