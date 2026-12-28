@@ -58,6 +58,7 @@ the request's own status, and undoing through a new proposal — is `orphex-acti
 Each line is one `skill` entry: its id, then a sample of the Turkish and English phrases that indicate it.
 
 - `action_recovery_v1` — değişikliği geri al; list requests awaiting approval
+- `adform_campaign_v1` — adform kampanyasını duraklat; activate an adform order
 - `akinon_campaign_write_v1` — Akinon kampanyası oluştur; generate akinon voucher codes
 - `akinon_catalog_write_v1` — Akinon fiyat güncelle; set akinon stock
 - `ga4_audience_activation_v1` — GA4 kitlemi Google Ads'e aktar; use a GA4 audience on TikTok
@@ -112,13 +113,11 @@ Each line is one `skill` entry: its id, then a sample of the Turkish and English
 - `stripe_dispute_fraud_write_v1` — stripe itiraza cevap ver; check fraud risk with stripe radar
 - `stripe_invoice_write_v1` — stripe fatura oluştur; add a line to a stripe invoice
 - `stripe_issuing_write_v1` — stripe kart çıkar; stripe card design
-- `stripe_money_write_v1` — stripe bakiyesini çek; order stripe climate
 - `stripe_payment_write_v1` — stripe iade yap; record an offline payment in stripe
 - `stripe_quote_tax_write_v1` — stripe teklif oluştur; add a stripe tax id
 - `stripe_report_write_v1` — stripe rapor çalıştır; change stripe sigma sql
 - `stripe_subscription_write_v1` — stripe abonelik başlat; stripe usage alert
 - `stripe_terminal_write_v1` — stripe terminal okuyucu ekle; tap to pay on iphone terms
-- `stripe_treasury_write_v1` — stripe treasury ödeme yap; stripe treasury transfer
 - `tag_manager_change_v1` — Tag Manager'da değişiklik yayınla; publish a Tag Manager container version
 - `tag_manager_platform_tag_install_v1` — GTM'e platform etiketi kur; install a pixel from the Tag Manager community template gallery
 - `tiktok_smart_plus_value_rule_set_v1` — TikTok value rule set oluştur; create a tiktok value rule set
