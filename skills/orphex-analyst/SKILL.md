@@ -175,17 +175,14 @@ work that question with the evidence loop above instead.
 ## Routing map
 
 This map lists only the entries that ship with Orphex's code. The method guides above are not
-in it; `skill_catalog` is the only way to reach them.
+in it; `skill_catalog` is the only way to reach them. Setting up or running an Orphex agent or
+routine is `orphex-agents-routines`.
 
 <!-- generated: routing -->
 
 Each line is one `guide` entry: its id, then a sample of the Turkish and English phrases that indicate it.
 
 - `ad_policy_status_v1` — reklam onaylandı mı; which headlines were disapproved
-- `agent_carried_lines_v1` — ajanlar arası taşınan satırların biçimi; what does the measurement line's reason mean
-- `agent_coordinator_protocol_v1` — koordinatör ajan nasıl çalışır; what happened to yesterday's proposals
-- `agent_run_protocol_v1` — ajan koşusu nasıl başlar ve biter; budget agent or bid agent for this campaign
-- `agent_setup_questions_v1` — ajan hangi kurulum sorularını soruyor; where is a setup answer saved
 - `brand_memory_setup_v1` — marka hafızasını aç; what should my brand terms be
 - `brand_memory_usage_v1` — marka hafızası; which notes apply to this change
 - `change_history_read_v1` — ne değişti; who paused my campaign
@@ -211,20 +208,6 @@ Each line is one `guide` entry: its id, then a sample of the Turkish and English
 - `plan_read_v1` — planım ne; upgrade my plan
 - `read_guidance_v1` — bir sonraki adımı öner; next step after this report
 - `roas_drop_diagnosis_v1` — ROAS düştü; how do I diagnose a ROAS drop
-- `routine_budget_ceiling_check_v1` — bütçe sınırı rutini; google account budget running out check
-- `routine_disapproved_ads_check_v1` — reddedilen reklam rutini; scheduled check for rejected ads
-- `routine_experiment_result_watch_v1` — deney sonucu izleme rutini; watch my platform experiments
-- `routine_external_change_check_v1` — platform dışı değişiklik rutini; daily change history check
-- `routine_fired_alerts_triage_v1` — tetiklenen alarmlar rutini; which alerts fired since yesterday
-- `routine_impact_analysis_review_v1` — etki analizi rutini; did my impact analysis find an effect
-- `routine_pacing_goal_check_v1` — hedefe göre tempo rutini; roas target pacing routine
-- `routine_peak_sale_campaign_readiness_v1` — black friday kampanya hazırlık rutini; peak sale campaign setup check
-- `routine_peak_sale_live_watch_v1` — black friday canlı izleme rutini; cyber monday live campaign watch
-- `routine_peak_sale_tracking_readiness_v1` — black friday ölçüm hazırlık rutini; peak sale measurement readiness check
-- `routine_scorecard_off_track_check_v1` — scorecard hedef rutini; check my kpi targets every week
-- `routine_weekly_sheet_report_v1` — haftalık tablo raporu rutini; weekly sheets export
-- `routines_runner_v1` — rutinlerimi çalıştır; what routines are due now
-- `setup_advisor_v1` — hangi rutinleri kurmalıyım; setup advisor for routines and agents
 - `shopify_cohort_ltv_by_channel_v1` — kanal bazında CAC ve LTV; Shopify cohort LTV
 - `subscription_catalog_state_v1` — revenuecat ürün arşivle; revenuecat catalog state
 - `subscription_customers_audiences_v1` — revenuecat müşteri ayrıntısı; revenuecat audience preview

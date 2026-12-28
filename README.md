@@ -57,7 +57,7 @@ carries the approval-first flow for making a change you ask for, such as a budge
 bid or a campaign's status: Claude shows you a preview, waits for your approval, and
 only then makes the change.
 
-- Six skills, written as plain Markdown instructions:
+- Nine skills, written as plain Markdown instructions:
   - `orphex-actions` — makes a change you ask for, such as pausing or enabling a
     campaign, changing a budget or a bid, creating a campaign, ad set or ad, adding
     negative keywords, uploading media, changing Tag Manager, GA4, Merchant Center,
@@ -69,14 +69,24 @@ only then makes the change.
     its own, such as adding a user to a Merchant Center account or installing a tag
     through Tag Manager, to that procedure, which `orphex-actions` then follows through
     the same approval-first flow.
+  - `orphex-ad-platform-reads` — routes a question that names one ad platform, such as
+    Google Ads, Meta or TikTok, to the guide for that platform's own live reads.
+  - `orphex-agents-routines` — routes setting up or running Orphex's agents and routines,
+    such as choosing which checks to schedule or running the ones due now, to the guide
+    for it. A subscription or an agent is changed by `orphex-actions`, through the same
+    approval-first flow.
   - `orphex-analyst` — answers questions about what the numbers are, why they moved
     and what to do about it, and routes each one to the prepared method that fits.
+  - `orphex-messaging-procedures` — routes a change on an email, push, SMS or
+    customer-engagement platform, such as scheduling a Braze send or building a Brevo
+    automation, to that platform's step-by-step procedure, which `orphex-actions` then
+    follows through the same approval-first flow.
   - `orphex-platform-actions` — routes a change you ask for on one named platform, such
     as a Trendyol price or an Amazon inbound plan, to the guide for that platform's own
     changes, which `orphex-actions` then makes through the same approval-first flow.
-  - `orphex-platform-reads` — routes a question that names one platform, whether an ad,
-    analytics, store, marketplace or CRM platform, to the guide for that platform's own
-    live reads.
+  - `orphex-platform-reads` — routes a question that names one other platform, whether an
+    analytics, store, marketplace, CRM, messaging or payment platform, to the guide for
+    that platform's own live reads.
   - `orphex-reporting` — builds a report, such as a weekly or monthly performance
     report, an executive summary or an account review, by filling one of the report
     templates the workspace can use.
@@ -100,11 +110,16 @@ that handles it.
   `orphex-reporting`, which starts from a prepared report template when the workspace
   has one.
 - "Which of our TikTok campaigns are active right now, and what budget is each one
-  on?" — a live read from the platform itself, routed by `orphex-platform-reads` to
+  on?" — a live read from the platform itself, routed by `orphex-ad-platform-reads` to
   the TikTok guide.
+- "Which orders came into our Trendyol store today?" — a live read from the store
+  itself, routed by `orphex-platform-reads` to the Trendyol guide.
 - "Who paused my Google Ads campaigns this week?" — a read of what changed, combining
   the platform's own change log with changes made through Orphex, routed by
   `orphex-analyst`.
+- "Which routines should we set up for this workspace?" — a suggestion made from the
+  connected platforms and recent account changes, routed by `orphex-agents-routines` to
+  the setup guide; nothing is set up until you approve its preview.
 - "Set the price of SKU 'TS-042' in our Trendyol store to 249.90, and show me the change
   first." — a change on one named platform, routed by `orphex-platform-actions` to the
   Trendyol change guide and made by `orphex-actions` after you approve the preview.
@@ -112,6 +127,9 @@ that handles it.
   with a step-by-step procedure of its own, routed by `orphex-action-procedures` to the
   Merchant Center account procedure and made by `orphex-actions` after you approve the
   preview.
+- "Schedule the 'Winter Sale' Braze campaign for Friday at 10:00." — a change on a
+  messaging platform, routed by `orphex-messaging-procedures` to the Braze scheduling
+  procedure and made by `orphex-actions` after you approve the preview.
 - "Raise the daily budget of the 'Summer Sale' Meta campaign from 100 to 120, and show
   me the change before you apply it." — a change, made by `orphex-actions`: Claude shows
   the before-and-after preview and applies it only after you approve.

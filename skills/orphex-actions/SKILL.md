@@ -70,8 +70,10 @@ The routing map below lists the procedures for changes that work the same across
 or happen in Orphex itself: budgets, new entities, uploads, negative keywords, creatives,
 alerts, scorecards, routines and exports. `skill_read` the one that fits before proposing; `safe_actions_usage_v1` and
 `action_handshake_v1` are the guides for the steps every write shares. A platform change
-with a procedure of its own is routed by `orphex-action-procedures`, and one documented as
-a platform's guide by `orphex-platform-actions`. The id of the thing to change comes from a read made on this connection
+with a procedure of its own is routed by `orphex-messaging-procedures` when the platform
+sends email, push, SMS or other messages to the person's customers and by
+`orphex-action-procedures` otherwise, and one documented as a platform's guide by
+`orphex-platform-actions`. The id of the thing to change comes from a read made on this connection
 or from the person, never from a guess.
 
 ### 2. Propose — `write_protocol` decides what that does
