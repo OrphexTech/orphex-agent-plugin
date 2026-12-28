@@ -111,9 +111,11 @@ Each line is one `guide` entry: its id, then a sample of the Turkish and English
 - `platform_reads_emarsys_v1` — emarsys campaigns; emarsys segmentleri
 - `platform_reads_firebase_v1` — firebase projesi; firebase audiences
 - `platform_reads_google_activity_v1` — Google performans oku; which keyword match type performed
+- `platform_reads_google_ad_manager_forecast_v1` — gam availability forecast; gam trafik tahmini
 - `platform_reads_google_ad_manager_programmatic_v1` — gam proposals waiting for us; which advertiser ran this ad on my site
 - `platform_reads_google_ad_manager_targeting_v1` — gam key values; ad manager content taxonomy categories
 - `platform_reads_google_ad_manager_v1` — google ad manager siparişleri; mcm child publisher invitation
+- `platform_reads_google_ad_manager_video_v1` — gam live stream status; ad manager cdn configuration
 - `platform_reads_google_analytics_activity_v1` — analytics oturum verisi; GA4 attribution paths
 - `platform_reads_google_analytics_segments_v1` — GA4 hangi metrikleri destekliyor; list ga4 dimensions and metrics
 - `platform_reads_google_analytics_v1` — ga4; which app does this GA4 property measure
