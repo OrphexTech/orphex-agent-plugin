@@ -79,6 +79,7 @@ Each line is one `skill` entry: its id, then a sample of the Turkish and English
 - `braze_person_write_v1` — braze kullanıcı özelliklerini güncelle; start a braze cdi sync
 - `braze_send_schedule_v1` — braze mesajını zamanla; schedule a braze canvas send
 - `braze_send_v1` — braze mesajı gönder; update a braze live activity
+- `brevo_account_access_v1` — brevo kullanıcı davet et; create a brevo custom role
 - `brevo_account_setup_v1` — brevo gönderici ekle; change the brevo brand kit
 - `brevo_automation_build_v1` — brevo otomasyonu oluştur; brevo welcome flow
 - `brevo_campaign_send_v1` — brevo kampanyasını gönder; delete a brevo campaign
