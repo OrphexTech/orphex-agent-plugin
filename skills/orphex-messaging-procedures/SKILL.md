@@ -55,14 +55,14 @@ Each line is one `skill` entry: its id, then a sample of the Turkish and English
 
 - `activecampaign_account_setup_write_v1` — activecampaign marka kiti oluştur; move an activecampaign user to a group
 - `activecampaign_audience_write_v1` — activecampaign listesi oluştur; block email domains on an activecampaign form
-- `activecampaign_automation_write_v1` — activecampaign otomasyonunu aç; add a contact to an activecampaign automation
+- `activecampaign_automation_write_v1` — activecampaign otomasyonunu aç; end a contact's run in an activecampaign automation
 - `activecampaign_campaign_write_v1` — activecampaign kampanyası oluştur; split test an activecampaign campaign
 - `activecampaign_crm_settings_write_v1` — activecampaign satış hattı oluştur; activecampaign crm calendar feed
 - `activecampaign_crm_write_v1` — activecampaign fırsat oluştur; add a note to an activecampaign deal
 - `activecampaign_custom_object_write_v1` — activecampaign özel nesne oluştur; update an activecampaign custom object record
 - `activecampaign_field_write_v1` — activecampaign özel alan oluştur; change an activecampaign sender address
 - `activecampaign_message_write_v1` — activecampaign sms gönder; assign an activecampaign whatsapp conversation
-- `activecampaign_people_write_v1` — activecampaign kişi ekle; add a note to an activecampaign contact
+- `activecampaign_people_write_v1` — activecampaign kişi ekle; remove a tag from an activecampaign contact
 - `activecampaign_send_v1` — activecampaign kampanyasını gönder; resume an activecampaign campaign
 - `activecampaign_sms_registration_write_v1` — activecampaign sms kaydı yap; submit activecampaign sms registration
 - `activecampaign_store_write_v1` — activecampaign mağaza bağla; test activecampaign browse abandonment

@@ -140,7 +140,7 @@ Each line is one `guide` entry: its id, then a sample of the Turkish and English
 - `platform_reads_tag_manager_v1` — GTM container denetimi; is the GA4 tag installed in GTM
 - `platform_reads_ticimax_v1` — ticimax siparişlerim; ticimax üyeleri
 - `platform_reads_trendyol_v1` — trendyol ürünlerim; trendyol müşteri soruları
-- `platform_reads_tsoft_v1` — t-soft storefront; t-soft iptal iade
+- `platform_reads_tsoft_v1` — t-soft storefront; t-soft satış kanalı
 - `platform_reads_upspring_v1` — upspring; upspring marka analizi
 - `platform_reads_woocommerce_v1` — woocommerce ürün yorumları; woocommerce star ratings
 
