@@ -28,6 +28,21 @@ report, platform or metric. Everything analytical is a **capability id** behind 
 found and run through the loop below. A session that never searches sees a handful of verbs
 and no data surface at all.
 
+## Which source answers
+
+The connected platforms, read live (`platform_management.performance_read`), are the default
+source; `orphex_source_routing_v1` is the guide to that rule. A question about spend or
+performance, a comparison of two periods included, is answered from there.
+
+Orphex's stored data is a second source that many connections do not have. It is open only
+where `skill_catalog` lists `orphex_stored_data_v1` for this workspace. Read that guide, and then
+stored data, only when it is listed and the question needs what it adds, such as one figure
+across platforms in one currency, Orphex's own findings, history a platform no longer answers or
+Orphex's own numbers asked by name. Where it is not listed, call no stored read: answer from the
+platforms, say which part they cannot answer and give no figure for it.
+
+Keep every account, platform, currency and source apart, each figure labelled.
+
 ## 1. Find the capability, then call it
 
 > capability_search, first with no arguments for an overview.
@@ -84,7 +99,9 @@ that answers better than a hand-assembled one.
 
 ## 4. The date window
 
-`date_start` / `date_end` are inclusive `YYYY-MM-DD` and **cannot run past yesterday**. Today
+A live platform read takes `date_from` / `date_to` and publishes its own freshness: follow what
+its describe says. On a stored-data read, `date_start` / `date_end` are inclusive
+`YYYY-MM-DD` and **cannot run past yesterday**. Today
 is not a complete day, so the surface will not report it: a later `date_end` is normalized
 down rather than refused. A plan with limited reporting history raises older dates to its
 window and drops an out-of-window comparison the same way.
@@ -134,7 +151,8 @@ This is the rule most often broken, and the one that produces a confidently wron
   it returns, rather than fetching daily rows and recomputing. Re-deriving a figure the
   source already computed is where a rule mismatch enters.
 - **Never sum money across currencies.** A set of amounts in more than one currency is not a
-  total; report them apart, or ask for the workspace's own reporting figure.
+  total; report them apart, or, where stored data is open, read the workspace's own reporting
+  figure.
 
 > skill_read one before building an analysis or change by hand, or stating how a number is computed, attributed or denominated.
 
@@ -157,12 +175,16 @@ matters, the `as_of`. Say what the evidence did not settle rather than rounding 
 > skill_catalog lists methods, procedures and doctrine; skill_read one before building an analysis or change by hand
 
 `skill_catalog` and `skill_read` are called directly — they are the door onto the prepared
-methods and they do not go through the discovery loop. The routing map below is
-pre-knowledge for choosing among them without a round-trip; the server is the authority when
-they disagree, because eligibility is per workspace and the corpus changes without this
-package changing. **Always `skill_read` the live entry before executing its flow** — the flows
-themselves are never shipped here, so this file can go out of date about what exists but can
-never assert a stale procedure.
+methods and they do not go through the discovery loop.
+
+The routing map below is what ships with the package, not what is open here: a guide in it may
+be closed to this workspace, and eligibility and the corpus change without this package
+changing. So call `skill_catalog` with `kind` `guide` before the first `skill_read`, and read
+only an id it lists. A `truncated` page is not the whole list: look in `remaining`, then follow
+`next_offset`. A failed call says nothing about what exists: follow its `next_call` or retry,
+and if it still fails, answer from the live read and say the guide list could not be read.
+**Always `skill_read` the live entry before executing its flow** — the flows are never shipped
+here.
 
 The analyses asked for most are Knowledge Library guides that the routing map below does not
 list: investigating an anomaly, reallocating budget, comparing platforms, search-term hygiene
