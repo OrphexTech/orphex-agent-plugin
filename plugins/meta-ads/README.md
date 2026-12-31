@@ -112,4 +112,4 @@ Questions and problems: [support@orphex.co](mailto:support@orphex.co).
 
 Copyright 2026 Orphex. Licensed under the Apache License, Version 2.0; see `LICENSE`.
 Meta, Facebook and Instagram are trademarks of Meta Platforms, Inc. This plugin is made by
-Orphex and is not affiliated with or endorsed by Meta.
+Orphex and is not endorsed by Meta.
