@@ -13,7 +13,7 @@ description: >-
   choosing a workspace or connecting a Meta ad account, use getting-started.
 ---
 
-# Meta Ads by Orphex
+# Orphex for Meta Ads
 
 ## When this applies
 

@@ -1,7 +1,7 @@
 ---
 name: getting-started
 description: >-
-  Get started with Meta Ads by Orphex: sign in to Orphex, see what the connection reaches,
+  Get started with Orphex for Meta Ads: sign in to Orphex, see what the connection reaches,
   choose the workspace, connect a Meta ad account when none is connected, and learn how a
   change is previewed and approved before anything runs. Use it on the first request of a
   session, when the person asks what this plugin can do or how to set it up, when the
@@ -10,11 +10,11 @@ description: >-
   reading, auditing or changing a Meta ad account, use meta-ads.
 ---
 
-# Getting started with Meta Ads by Orphex
+# Getting started with Orphex for Meta Ads
 
 ## What this plugin is
 
-Meta Ads by Orphex connects this assistant to the person's Orphex account through one MCP
+Orphex for Meta Ads connects this assistant to the person's Orphex account through one MCP
 server, `orphex`. Orphex holds the connection to Meta: the person's Meta sign-in stays in
 Orphex, and the assistant reaches Meta only through the capabilities Orphex publishes for
 their workspace. The plugin itself runs nothing on the person's machine.

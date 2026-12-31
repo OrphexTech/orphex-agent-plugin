@@ -1,7 +1,7 @@
 ---
 name: getting-started
 description: >-
-  Get started with Google Ads by Orphex: sign in to Orphex, see what the connection
+  Get started with Orphex for Google Ads: sign in to Orphex, see what the connection
   reaches, choose the workspace, connect a Google Ads account when none is connected, and
   learn how a change is previewed and approved before anything runs. Use it on the first
   request of a session, when the person asks what this plugin can do or how to set it up,
@@ -10,11 +10,11 @@ description: >-
   changes. For reading, auditing or changing a Google Ads account, use google-ads.
 ---
 
-# Getting started with Google Ads by Orphex
+# Getting started with Orphex for Google Ads
 
 ## What this plugin is
 
-Google Ads by Orphex connects this assistant to the person's Orphex account through one
+Orphex for Google Ads connects this assistant to the person's Orphex account through one
 MCP server, `orphex`. Orphex holds the connection to Google Ads: the person's Google
 sign-in stays in Orphex, and the assistant reaches Google Ads only through the capabilities
 Orphex publishes for their workspace. The plugin itself runs nothing on the person's

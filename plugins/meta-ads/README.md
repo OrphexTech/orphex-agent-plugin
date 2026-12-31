@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/OrphexTech/orphex-agent-plugin/claude-platforms/plugins/meta-ads/.claude-plugin/icon.png" alt="Orphex logo" width="96">
 
-# Meta Ads by Orphex
+# Orphex for Meta Ads
 
 **Ask Claude about your Meta ad accounts — Facebook and Instagram ads — and make changes
 only after you approve them.**
@@ -11,7 +11,7 @@ only after you approve them.**
 
 ## What it does
 
-Meta Ads by Orphex connects Claude to your Orphex account and the Meta ad accounts your
+Orphex for Meta Ads connects Claude to your Orphex account and the Meta ad accounts your
 Orphex workspace has connected. With it, Claude can:
 
 - **Choose the ad account** you mean, across the accounts and Business portfolios your
@@ -42,7 +42,7 @@ the sign-in on port 33418 of your machine, so that port has to be free while you
 Replace the names below with your own campaigns and accounts. Each one names the skill
 that handles it.
 
-- "Set up Meta Ads by Orphex and show me which ad accounts you can see." — sign-in,
+- "Set up Orphex for Meta Ads and show me which ad accounts you can see." — sign-in,
   workspace and ad account selection, handled by `getting-started`.
 - "How did our Meta campaigns do last week compared with the week before?" — a report
   from Meta's live numbers, built with `meta-ads`.

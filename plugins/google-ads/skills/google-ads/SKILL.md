@@ -14,7 +14,7 @@ description: >-
   workspace or connecting a Google Ads account, use getting-started.
 ---
 
-# Google Ads by Orphex
+# Orphex for Google Ads
 
 ## When this applies
 

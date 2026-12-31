@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/OrphexTech/orphex-agent-plugin/claude-platforms/plugins/google-ads/.claude-plugin/icon.png" alt="Orphex logo" width="96">
 
-# Google Ads by Orphex
+# Orphex for Google Ads
 
 **Ask Claude about your Google Ads accounts — Search, Shopping and Performance Max — and
 make changes only after you approve them.**
@@ -11,7 +11,7 @@ make changes only after you approve them.**
 
 ## What it does
 
-Google Ads by Orphex connects Claude to your Orphex account and the Google Ads accounts
+Orphex for Google Ads connects Claude to your Orphex account and the Google Ads accounts
 your Orphex workspace has connected. With it, Claude can:
 
 - **Choose the account** you mean, across the accounts and manager accounts your
@@ -46,7 +46,7 @@ the sign-in on port 33418 of your machine, so that port has to be free while you
 Replace the names below with your own campaigns and accounts. Each one names the skill
 that handles it.
 
-- "Set up Google Ads by Orphex and show me which accounts you can see." — sign-in,
+- "Set up Orphex for Google Ads and show me which accounts you can see." — sign-in,
   workspace and account selection, handled by `getting-started`.
 - "How did our Google Ads campaigns do last week compared with the week before?" — a
   report from Google's live numbers, built with `google-ads`.
