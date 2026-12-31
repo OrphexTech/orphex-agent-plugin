@@ -55,6 +55,7 @@ Each line is one `guide` entry: its id, then a sample of the Turkish and English
 
 - `agent_carried_lines_v1` — ajanlar arası taşınan satırların biçimi; which guard holds this lever and until when
 - `agent_coordinator_protocol_v1` — koordinatör ajan nasıl çalışır; which lever does no step own
+- `agent_one_question_v1` — koordinatör ajana tek soru sormak; does a question start every step
 - `agent_run_protocol_v1` — ajan koşusu nasıl başlar ve biter; budget agent or bid agent for this campaign
 - `agent_setup_questions_v1` — ajan hangi kurulum sorularını soruyor; where is a setup answer saved
 - `routine_budget_ceiling_check_v1` — bütçe sınırı rutini; google account budget running out check
