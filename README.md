@@ -215,8 +215,7 @@ support address above.
 Copyright 2026 Orphex. Licensed under the Apache License, Version 2.0; see `LICENSE`.
 
 Meta, Facebook, Instagram and WhatsApp are trademarks of Meta Platforms, Inc. Other names
-belong to their owners. Orphex is an independent product and is not affiliated with or
-endorsed by them.
+belong to their owners. Orphex is an independent product and is not endorsed by them.
 
 ## Upload to ChatGPT
 
