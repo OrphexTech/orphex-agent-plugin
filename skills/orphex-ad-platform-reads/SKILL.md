@@ -93,7 +93,7 @@ Each line is one `guide` entry: its id, then a sample of the Turkish and English
 - `platform_reads_meta_catalog_v1` — meta catalog products; meta katalog feed zamanlaması
 - `platform_reads_meta_changes_v1` — Meta değişiklik geçmişi; meta recommendations
 - `platform_reads_meta_segments_v1` — Meta kırılımları; meta creative asset breakdown
-- `platform_reads_meta_social_v1` — bağlı facebook sayfalarını listele; organic reach and views
+- `platform_reads_meta_social_v1` — bağlı Facebook sayfalarını listele; organic reach and views
 - `platform_reads_meta_v1` — meta; meta custom conversions
 - `platform_reads_openai_ads_activity_v1` — OpenAI Ads performansı; openai ads attributed events
 - `platform_reads_openai_ads_v1` — OpenAI Ads hesabını listele; openai ads account currency

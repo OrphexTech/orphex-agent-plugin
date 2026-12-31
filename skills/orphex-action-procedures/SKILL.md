@@ -98,7 +98,7 @@ Each line is one `skill` entry: its id, then a sample of the Turkish and English
 - `meta_business_portfolio_assets_v1` — Meta Business portföyünü oku; read a Meta Business portfolio
 - `meta_catalog_feed_write_v1` — Meta katalog oluştur; manage a meta catalog and its feeds
 - `meta_pixel_signals_sharing_write_v1` — Meta pikselini oluştur veya paylaş; read meta business signals and sharing requests
-- `meta_whatsapp_templates_v1` — WhatsApp şablonlarını listele; read whatsapp messaging cost
+- `meta_whatsapp_templates_v1` — WhatsApp şablonlarını listele; read WhatsApp messaging cost
 - `nebim_write_v1` — nebim müşteri ekle; create a nebim sales invoice
 - `search_console_sitemap_write_v1` — search console sitemap gönder; site haritasını search console'dan kaldır
 - `shopify_storefront_tags_v1` — Shopify mağazama GTM kur; set the Shopify storefront tags
