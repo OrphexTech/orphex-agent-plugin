@@ -61,6 +61,7 @@ Each line is one `skill` entry: its id, then a sample of the Turkish and English
 - `adform_campaign_v1` — adform kampanyasını duraklat; activate an adform order
 - `akinon_campaign_write_v1` — Akinon kampanyası oluştur; generate akinon voucher codes
 - `akinon_catalog_write_v1` — Akinon fiyat güncelle; set akinon stock
+- `applovin_ads_campaign_v1` — AppLovin Ads günlük bütçesini değiştir; upload an applovin ads playable
 - `ga4_audience_activation_v1` — GA4 kitlemi Google Ads'e aktar; use a GA4 audience on TikTok
 - `google_analytics_360_hierarchy_write_v1` — GA4 rollup property oluştur; remove a GA4 rollup source link
 - `google_analytics_admin_access_write_v1` — bu GA4 property'sine kimler erişebiliyor; accept Google Analytics terms
